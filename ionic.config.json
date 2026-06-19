@@ -1,0 +1,7 @@
+{
+  "name": "avaliação-formadora-4",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
